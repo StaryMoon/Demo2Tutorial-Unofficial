@@ -1,0 +1,7 @@
+paper: "Demo2Tutorial: From Human Experience to Multimodal Software Tutorials"
+input_mode: "sequence"
+hidden_dim: 128
+num_layers: 2
+num_heads: 4
+output_dim: 3
+status: "default lightweight reproduction config"
