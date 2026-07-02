@@ -8,11 +8,31 @@
 [CVPR 2026 / arXiv 2026]  
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Unofficial-Reproduction-orange)
 
-[Paper](https://arxiv.org/abs/2606.03951) · [Project / Reference](https://openaccess.thecvf.com/content/CVPR2026/papers/Bai_Demo2Tutorial_From_Human_Experience_to_Multimodal_Software_Tutorials_CVPR_2026_paper.pdf) · [Issues](https://github.com/StaryMoon/Demo2Tutorial-Unofficial/issues)
+[Paper](https://arxiv.org/abs/2606.03951) · [Project / Reference](https://github.com/showlab/Demo2Tutorial) · [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Bai_Demo2Tutorial_From_Human_Experience_to_Multimodal_Software_Tutorials_CVPR_2026_paper.pdf) · [Issues](https://github.com/StaryMoon/Demo2Tutorial-Unofficial/issues)
 
 </div>
 
 > This is an **unofficial** implementation maintained by [@StaryMoon](https://github.com/StaryMoon). If this repository helps your reading, reproduction, or course project, please consider giving it a star and following my GitHub profile.
+
+## Paper / Project Preview
+
+<p align="center">
+  <img src="assets/paper-preview.png" alt="Demo2Tutorial-Unofficial paper or project page preview" width="900">
+</p>
+
+<sub>Image source: public paper/project page screenshot, [Project / Reference](https://github.com/showlab/Demo2Tutorial). Captured/organized on 2026-07-02. This repository is unofficial and is not affiliated with the paper authors.</sub>
+
+## At a Glance
+
+| Item | Details |
+|---|---|
+| Paper | Demo2Tutorial: From Human Experience to Multimodal Software Tutorials |
+| Venue / Source | CVPR 2026 / arXiv 2026 |
+| Focus | This repository organizes a PyTorch implementation for Demo2Tutorial: From Human Experience to Multimodal Software Tutorials, focusing on multimodal software tutorial generation... |
+| Repository type | Unofficial PyTorch reproduction starter |
+| Local entry point | `python scripts/smoke_test.py` |
+
+
 
 ## News
 
